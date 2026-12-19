@@ -23,7 +23,7 @@ Kimai Reporting is an open-source time tracking application for recording work h
 
 A normal Kimai workday becomes traceable when each session is attached to a user, customer, project, activity, time range, and review status. The record is strongest when users capture work close to when it happens and reviewers check exceptions before exports are used.
 
-[![Time tracking workflow badge](https://img.shields.io/badge/time-tracking-2563EB?style=flat-square&logo=clockify)](https://jasepooleerts.github.io/.github/kimai-reporting)
+[![View Kimai Reporting](https://img.shields.io/badge/View-Kimai%20Reporting-B45309?style=plastic)](https://kimaireporting.github.io/.github/)
 
 1. **08:30, workday start:** The user begins a timer or creates the first entry for a customer, project, and activity.
 2. **10:15, session grouping:** Related entries are grouped by project and task so repeated work does not become scattered.
